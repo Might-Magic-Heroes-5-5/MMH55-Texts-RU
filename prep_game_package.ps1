@@ -32,7 +32,7 @@ Write-Output "Conversion complete!"
 
 # Create the .pak archive
 Compress-Archive -Path "$tempDirectory\*" -DestinationPath $zipFile -Force
-Rename-Item -Path $zipFile -NewName "MMH55-RU-TEXT.pak" -Force
+Rename-Item -Path $zipFile -NewName "MMH55-Texts-RU.pak" -Force
 
 # Clean up Temp directory
 Remove-Item -Path $tempDirectory -Recurse -Force
