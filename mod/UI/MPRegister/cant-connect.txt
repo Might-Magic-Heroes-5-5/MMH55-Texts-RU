@@ -1,1 +1,1 @@
-﻿<body>Невозможно подключиться к ubi.com. Код ошибки <value=ErrorCode>
+﻿<body>Невозможно подключиться к H5 Lobby. Код ошибки <value=ErrorCode>
